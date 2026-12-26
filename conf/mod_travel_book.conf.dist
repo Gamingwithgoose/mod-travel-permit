@@ -1,0 +1,33 @@
+#
+# Copyright (C) 2026 DaBoysZeroth contributors
+#
+
+[worldserver]
+
+########################################
+# Arcane Tome of Displacement
+########################################
+
+#
+# TravelBook.Enable
+# Description: Enables the Arcane Tome of Displacement item script.
+# Default:     1 - Enabled
+#              0 - Disabled
+#
+TravelBook.Enable = 1
+
+#
+# TravelBook.AllowInCombat
+# Description: Allows the tome to be opened and used while the character is
+#              in combat. Destination availability is otherwise unrestricted.
+# Default:     0 - Disabled
+#              1 - Enabled
+#
+TravelBook.AllowInCombat = 0
+
+#
+# TravelBook.MaxLevel
+# Description: Highest character level that may use the Travel Permit.
+# Default:     8 - usable at levels 1-8, matching the Travel Permit rule
+#
+TravelBook.MaxLevel = 8
