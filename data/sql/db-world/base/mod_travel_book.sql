@@ -3,6 +3,9 @@
 -- Rebinds the existing Travel Permit item (977028) to the gossip item script
 -- and seeds exactly six starting-zone destinations.
 -- Gossip text uses npc_text ID 977028; verify it is unused before importing.
+-- Faction Free only: never apply this to the main Descension world database.
+
+USE `acore_world_factionfree`;
 
 CREATE TABLE IF NOT EXISTS `mod_travel_book_destinations` (
   `id` int unsigned NOT NULL,
